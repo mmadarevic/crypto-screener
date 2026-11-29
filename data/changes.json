@@ -1,68 +1,48 @@
 {
- "generated": "2026-11-28T15:22:14+00:00",
+ "generated": "2026-11-29T15:24:16+00:00",
  "summary": {
-  "neu": 15,
-  "raus": 27,
-  "cap": 5,
-  "band": 8,
+  "neu": 16,
+  "raus": 31,
+  "cap": 3,
+  "band": 4,
   "social": 0,
   "gebuehren": 0
  },
  "neu": [
   {
-   "symbol": "KAU",
-   "name": "Kinesis Gold",
-   "cap": 320212695,
+   "symbol": "SYRUPUSDG",
+   "name": "syrupUSDG",
+   "cap": 285119745,
    "band": "150-500",
-   "jahr": 2023,
+   "jahr": 2026,
    "categories": [
-    "real-world-assets-rwa"
+    "decentralized-finance-defi"
    ]
   },
   {
-   "symbol": "EETH",
-   "name": "ether.fi Staked ETH",
-   "cap": 129380477,
-   "band": "50-150",
-   "jahr": 2025,
-   "categories": [
-    "liquid-staking-tokens"
-   ]
-  },
-  {
-   "symbol": "LISUSD",
-   "name": "Lista USD",
-   "cap": 74137043,
-   "band": "50-150",
+   "symbol": "OHM",
+   "name": "Olympus",
+   "cap": 206866461,
+   "band": "150-500",
    "jahr": 2022,
    "categories": [
     "decentralized-finance-defi"
    ]
   },
   {
-   "symbol": "VVS",
-   "name": "VVS Finance",
-   "cap": 26624412,
+   "symbol": "XNO",
+   "name": "Nano",
+   "cap": 37308552,
    "band": "5-50",
-   "jahr": 2026,
+   "jahr": 2017,
    "categories": [
-    "decentralized-finance-defi"
+    "payment-solutions"
    ]
   },
   {
-   "symbol": "MVL",
-   "name": "MVL",
-   "cap": 22932300,
-   "band": "5-50",
-   "jahr": 2020,
-   "categories": [
-    "depin"
-   ]
-  },
-  {
-   "symbol": "SN3",
-   "name": "τemplar",
-   "cap": 19245260,
+   "symbol": "SN120",
+   "name": "affine",
+   "cap": 32403876,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
@@ -70,9 +50,59 @@
    ]
   },
   {
-   "symbol": "TORN",
-   "name": "Tornado Cash",
-   "cap": 17380372,
+   "symbol": "ABT",
+   "name": "Arcblock",
+   "cap": 21717226,
+   "band": "5-50",
+   "jahr": 2020,
+   "categories": [
+    "artificial-intelligence"
+   ]
+  },
+  {
+   "symbol": "BDCA",
+   "name": "BitDCA",
+   "cap": 18224599,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "payment-solutions"
+   ]
+  },
+  {
+   "symbol": "TAC",
+   "name": "Tacit Token",
+   "cap": 15177794,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "decentralized-finance-defi"
+   ]
+  },
+  {
+   "symbol": "AWIN",
+   "name": "AlphaWin",
+   "cap": 10188408,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "artificial-intelligence"
+   ]
+  },
+  {
+   "symbol": "PARTI",
+   "name": "Particle Network",
+   "cap": 9853089,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "decentralized-finance-defi"
+   ]
+  },
+  {
+   "symbol": "LOAN",
+   "name": "Loan Protocol",
+   "cap": 9788023,
    "band": "5-50",
    "jahr": 2023,
    "categories": [
@@ -80,9 +110,19 @@
    ]
   },
   {
-   "symbol": "VAR",
-   "name": "Variational X",
-   "cap": 11951461,
+   "symbol": "SN107",
+   "name": "Tiger Alpha",
+   "cap": 8681877,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "artificial-intelligence"
+   ]
+  },
+  {
+   "symbol": "CLO",
+   "name": "Clovis Network",
+   "cap": 8269707,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
@@ -90,29 +130,19 @@
    ]
   },
   {
-   "symbol": "ANTON",
-   "name": "Anthropic (Ondo Tokenized Stock)",
-   "cap": 10032698,
+   "symbol": "M87",
+   "name": "MESSIER",
+   "cap": 7386559,
    "band": "5-50",
-   "jahr": 2026,
+   "jahr": 2023,
    "categories": [
-    "real-world-assets-rwa"
+    "artificial-intelligence"
    ]
   },
   {
-   "symbol": "GLDON",
-   "name": "SPDR Gold Shares (Ondo Tokenized)",
-   "cap": 7684744,
-   "band": "5-50",
-   "jahr": 2026,
-   "categories": [
-    "real-world-assets-rwa"
-   ]
-  },
-  {
-   "symbol": "SN39",
-   "name": "basilica",
-   "cap": 7203143,
+   "symbol": "SN114",
+   "name": "Level 114",
+   "cap": 7316169,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
@@ -120,254 +150,221 @@
    ]
   },
   {
-   "symbol": "ASUSDF",
-   "name": "Aster Staked USDF",
-   "cap": 5778363,
-   "band": "5-50",
-   "jahr": 2025,
-   "categories": [
-    "liquid-staking-tokens"
-   ]
-  },
-  {
-   "symbol": "NETX",
-   "name": "NetX",
-   "cap": 5607470,
+   "symbol": "OGY",
+   "name": "ORIGYN",
+   "cap": 6055089,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
-    "artificial-intelligence",
-    "payment-solutions"
+    "real-world-assets-rwa"
    ]
   },
   {
-   "symbol": "SN112",
-   "name": "THOR",
-   "cap": 5093080,
+   "symbol": "AAOIB",
+   "name": "Applied Optoelectronics (bStocks Tokenized Stock)",
+   "cap": 6012409,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
-    "artificial-intelligence"
-   ]
-  },
-  {
-   "symbol": "BZZ",
-   "name": "Swarm",
-   "cap": 5011950,
-   "band": "5-50",
-   "jahr": 2026,
-   "categories": [
-    "depin"
+    "real-world-assets-rwa"
    ]
   }
  ],
  "raus": [
   {
-   "symbol": "SYRUPUSDG",
-   "name": "syrupUSDG",
-   "cap": 288273736
+   "symbol": "KAU",
+   "name": "Kinesis Gold",
+   "cap": 320212695
   },
   {
-   "symbol": "OHM",
-   "name": "Olympus",
-   "cap": 212808132
+   "symbol": "FRAX",
+   "name": "Legacy Frax Dollar",
+   "cap": 218001800
   },
   {
-   "symbol": "XNO",
-   "name": "Nano",
-   "cap": 38397719
+   "symbol": "KAG",
+   "name": "Kinesis Silver",
+   "cap": 159597309
   },
   {
-   "symbol": "LCX",
-   "name": "LCX",
-   "cap": 28698513
+   "symbol": "SAVAX",
+   "name": "BENQI Liquid Staked AVAX",
+   "cap": 152594340
   },
   {
-   "symbol": "INTCX",
-   "name": "Intel xStock",
-   "cap": 28233150
+   "symbol": "INF",
+   "name": "Sanctum Infinity",
+   "cap": 131895963
   },
   {
-   "symbol": "EURE",
-   "name": "Monerium EUR emoney",
-   "cap": 28108209
+   "symbol": "EETH",
+   "name": "ether.fi Staked ETH",
+   "cap": 129380477
   },
   {
-   "symbol": "PREOPAI",
-   "name": "OpenAI (Republic Pre-IPO)",
-   "cap": 20728076
+   "symbol": "LISUSD",
+   "name": "Lista USD",
+   "cap": 74137043
   },
   {
-   "symbol": "AO",
-   "name": "ao Computer",
-   "cap": 16246455
+   "symbol": "SN4",
+   "name": "Targon",
+   "cap": 58568370
   },
   {
-   "symbol": "TAC",
-   "name": "Tacit Token",
-   "cap": 14668291
+   "symbol": "OETH",
+   "name": "Origin Ether",
+   "cap": 56202619
   },
   {
-   "symbol": "ADS",
-   "name": "Adshares",
-   "cap": 12921827
+   "symbol": "BRZ",
+   "name": "Brazilian Digital",
+   "cap": 49151459
   },
   {
-   "symbol": "FAI",
-   "name": "Freysa AI",
-   "cap": 12158315
+   "symbol": "HSOL",
+   "name": "Helius Staked SOL",
+   "cap": 41301687
   },
   {
-   "symbol": "SKHYX",
-   "name": "SK Hynix xStock",
-   "cap": 11683051
+   "symbol": "ZCHF",
+   "name": "Frankencoin",
+   "cap": 40467904
   },
   {
-   "symbol": "SGOVON",
-   "name": "iShares 0-3 Month Treasury Bond ETF (Ondo Tokenized ETF)",
-   "cap": 10995396
+   "symbol": "HASUI",
+   "name": "Haedal Staked SUI",
+   "cap": 39050033
   },
   {
-   "symbol": "AWIN",
-   "name": "AlphaWin",
-   "cap": 10203707
+   "symbol": "SUSDAT",
+   "name": "Saturn sUSDat",
+   "cap": 34436489
   },
   {
-   "symbol": "DEFI.SSI",
-   "name": "DEFI.ssi",
-   "cap": 9681705
+   "symbol": "VVS",
+   "name": "VVS Finance",
+   "cap": 26624412
   },
   {
-   "symbol": "LOAN",
-   "name": "Loan Protocol",
-   "cap": 9206963
+   "symbol": "SN9",
+   "name": "iota",
+   "cap": 24696484
   },
   {
-   "symbol": "SN48",
-   "name": "Quantum Compute",
-   "cap": 8910444
+   "symbol": "MVL",
+   "name": "MVL",
+   "cap": 22932300
   },
   {
-   "symbol": "FOGO",
-   "name": "Fogo",
-   "cap": 8446897
+   "symbol": "SNDKX",
+   "name": "Sandisk Corporation xStock",
+   "cap": 20948255
   },
   {
-   "symbol": "MYX",
-   "name": "MYX Finance",
-   "cap": 8278322
+   "symbol": "SN3",
+   "name": "τemplar",
+   "cap": 19245260
   },
   {
-   "symbol": "M87",
-   "name": "MESSIER",
-   "cap": 7891401
+   "symbol": "OPAIPON",
+   "name": "OpenAI (Ondo Private Market Note)",
+   "cap": 16035145
   },
   {
-   "symbol": "BGSOL",
-   "name": "Bitget Staked SOL",
-   "cap": 7423686
+   "symbol": "POKT",
+   "name": "Pocket Network",
+   "cap": 12810325
   },
   {
-   "symbol": "SOXSB",
-   "name": "Direxion Semiconductor Bear 3X ETF (bStocks Tokenized ETF)",
-   "cap": 7184912
+   "symbol": "ANYONE",
+   "name": "ANyONe Protocol",
+   "cap": 12625145
   },
   {
-   "symbol": "GMEB",
-   "name": "GameStop (bStocks Tokenized Stock)",
-   "cap": 6840653
+   "symbol": "SN110",
+   "name": "Green Compute",
+   "cap": 12426824
   },
   {
-   "symbol": "AMDX",
-   "name": "AMD xStock",
-   "cap": 6290660
+   "symbol": "VAR",
+   "name": "Variational X",
+   "cap": 11951461
   },
   {
-   "symbol": "AAOIB",
-   "name": "Applied Optoelectronics (bStocks Tokenized Stock)",
-   "cap": 5960568
+   "symbol": "SN93",
+   "name": "Bitcast",
+   "cap": 11711226
   },
   {
-   "symbol": "COINON",
-   "name": "Coinbase (Ondo Tokenized Stock)",
-   "cap": 5881531
+   "symbol": "RSOXL",
+   "name": "Direxion Daily Semi Bull 3X ETF Tokenized Stock (Reality)",
+   "cap": 8817471
   },
   {
-   "symbol": "SN61",
-   "name": "RedTeam",
-   "cap": 5248570
+   "symbol": "NATIX",
+   "name": "NATIX Network",
+   "cap": 8004817
+  },
+  {
+   "symbol": "MSFTX",
+   "name": "Microsoft xStock",
+   "cap": 7507990
+  },
+  {
+   "symbol": "ASUSDF",
+   "name": "Aster Staked USDF",
+   "cap": 5778363
+  },
+  {
+   "symbol": "SN1",
+   "name": "Apex",
+   "cap": 5346778
+  },
+  {
+   "symbol": "SN112",
+   "name": "THOR",
+   "cap": 5093080
   }
  ],
  "cap": [
   {
-   "symbol": "ONYC",
-   "von": 88168272,
-   "nach": 262605084,
-   "pct": 197.8
-  },
-  {
    "symbol": "O",
-   "von": 106615810,
-   "nach": 196093852,
-   "pct": 83.9
+   "von": 196093852,
+   "nach": 121094373,
+   "pct": -38.2
   },
   {
-   "symbol": "LAB",
-   "von": 24010897,
-   "nach": 32080743,
-   "pct": 33.6
+   "symbol": "TAG",
+   "von": 58468763,
+   "nach": 77085198,
+   "pct": 31.8
   },
   {
    "symbol": "EVAA",
-   "von": 8551589,
-   "nach": 13820673,
-   "pct": 61.6
-  },
-  {
-   "symbol": "RSOXL",
-   "von": 6282874,
-   "nach": 8817471,
-   "pct": 40.3
+   "von": 13820673,
+   "nach": 30582044,
+   "pct": 121.3
   }
  ],
  "band": [
   {
-   "symbol": "ONYC",
-   "von": "50-150",
-   "nach": "150-500"
-  },
-  {
    "symbol": "O",
-   "von": "50-150",
-   "nach": "150-500"
+   "von": "150-500",
+   "nach": "50-150"
   },
   {
-   "symbol": "TAG",
+   "symbol": "SPYON",
    "von": "5-50",
    "nach": "50-150"
+  },
+  {
+   "symbol": "NMR",
+   "von": "50-150",
+   "nach": "5-50"
   },
   {
    "symbol": "WIN",
-   "von": "5-50",
-   "nach": "50-150"
-  },
-  {
-   "symbol": "BABY",
-   "von": "5-50",
-   "nach": "50-150"
-  },
-  {
-   "symbol": "ARKM",
-   "von": "50-150",
-   "nach": "5-50"
-  },
-  {
-   "symbol": "ZETA",
-   "von": "50-150",
-   "nach": "5-50"
-  },
-  {
-   "symbol": "VELVET",
    "von": "50-150",
    "nach": "5-50"
   }
