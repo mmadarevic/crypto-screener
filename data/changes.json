@@ -1,78 +1,140 @@
 {
- "generated": "2026-12-18T12:24:09+00:00",
+ "generated": "2026-12-19T11:47:51+00:00",
  "summary": {
-  "neu": 16,
-  "raus": 22,
-  "cap": 2,
-  "band": 8,
+  "neu": 24,
+  "raus": 21,
+  "cap": 8,
+  "band": 7,
   "social": 0,
   "gebuehren": 0
  },
  "neu": [
   {
-   "symbol": "XDC",
-   "name": "XDC Network",
-   "cap": 496943345,
+   "symbol": "KAU",
+   "name": "Kinesis Gold",
+   "cap": 320910125,
    "band": "150-500",
-   "jahr": 2019,
+   "jahr": 2023,
    "categories": [
     "real-world-assets-rwa"
    ]
   },
   {
-   "symbol": "PSTUSDC",
-   "name": "PayFi Strategy Token USDC",
-   "cap": 431892301,
-   "band": "150-500",
-   "jahr": 2025,
-   "categories": [
-    "decentralized-finance-defi"
-   ]
-  },
-  {
-   "symbol": "BSOL",
-   "name": "BlazeStake Staked SOL",
-   "cap": 48379090,
-   "band": "5-50",
-   "jahr": 2023,
+   "symbol": "PSOL",
+   "name": "Phantom Staked SOL",
+   "cap": 100239120,
+   "band": "50-150",
+   "jahr": 2026,
    "categories": [
     "liquid-staking-tokens"
    ]
   },
   {
-   "symbol": "AIOT",
-   "name": "OKZOO",
-   "cap": 36891813,
-   "band": "5-50",
-   "jahr": 2026,
+   "symbol": "SFRXETH",
+   "name": "Staked Frax Ether",
+   "cap": 63566207,
+   "band": "50-150",
+   "jahr": 2022,
    "categories": [
-    "artificial-intelligence"
+    "decentralized-finance-defi",
+    "liquid-staking-tokens"
    ]
   },
   {
-   "symbol": "PWT",
-   "name": "Permacast",
-   "cap": 24944426,
-   "band": "5-50",
+   "symbol": "BRZ",
+   "name": "Brazilian Digital",
+   "cap": 52038734,
+   "band": "50-150",
    "jahr": 2026,
    "categories": [
-    "artificial-intelligence"
+    "decentralized-finance-defi"
    ]
   },
   {
-   "symbol": "INTCX",
-   "name": "Intel xStock",
-   "cap": 24777499,
+   "symbol": "OETH",
+   "name": "Origin Ether",
+   "cap": 45680824,
    "band": "5-50",
    "jahr": 2025,
+   "categories": [
+    "decentralized-finance-defi",
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "symbol": "MAG7XON",
+   "name": "Ondo Magnificent 7 and Crypto Portfolio",
+   "cap": 32615083,
+   "band": "5-50",
+   "jahr": 2026,
    "categories": [
     "real-world-assets-rwa"
    ]
   },
   {
-   "symbol": "VVS",
-   "name": "VVS Finance",
-   "cap": 23906756,
+   "symbol": "KMHYPE",
+   "name": "Kinetiq Markets HYPE",
+   "cap": 31756938,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "symbol": "BRAINON",
+   "name": "Ondo AI Leaders Portfolio",
+   "cap": 28054591,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "real-world-assets-rwa"
+   ]
+  },
+  {
+   "symbol": "SN3",
+   "name": "τemplar",
+   "cap": 18774577,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "artificial-intelligence"
+   ]
+  },
+  {
+   "symbol": "SN68",
+   "name": "NOVA",
+   "cap": 13501433,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "artificial-intelligence"
+   ]
+  },
+  {
+   "symbol": "DYNFON",
+   "name": "iShares US Equity Factor Rotation Active ETF (Ondo Tokenized)",
+   "cap": 12327346,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "real-world-assets-rwa"
+   ]
+  },
+  {
+   "symbol": "COROON",
+   "name": "iShares International Country Rotation Active ETF (Ondo Tokenized)",
+   "cap": 11043009,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "real-world-assets-rwa"
+   ]
+  },
+  {
+   "symbol": "MNDE",
+   "name": "Marinade",
+   "cap": 9992927,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
@@ -80,19 +142,89 @@
    ]
   },
   {
-   "symbol": "TORN",
-   "name": "Tornado Cash",
-   "cap": 16360276,
+   "symbol": "RSOXL",
+   "name": "Direxion Daily Semi Bull 3X ETF Tokenized Stock (Reality)",
+   "cap": 9181414,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "real-world-assets-rwa"
+   ]
+  },
+  {
+   "symbol": "APR",
+   "name": "Capricorn",
+   "cap": 7965285,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "decentralized-finance-defi"
+   ]
+  },
+  {
+   "symbol": "LAYER",
+   "name": "Solayer",
+   "cap": 7484547,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "decentralized-finance-defi"
+   ]
+  },
+  {
+   "symbol": "WET",
+   "name": "HumidiFi",
+   "cap": 7423532,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "decentralized-finance-defi"
+   ]
+  },
+  {
+   "symbol": "MSFTON",
+   "name": "Microsoft (Ondo Tokenized Stock)",
+   "cap": 7407589,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "real-world-assets-rwa"
+   ]
+  },
+  {
+   "symbol": "INROON",
+   "name": "iShares US Industry Rotation Active ETF (Ondo Tokenized)",
+   "cap": 7293671,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "real-world-assets-rwa"
+   ]
+  },
+  {
+   "symbol": "BLCRON",
+   "name": "iShares Large Cap Core Active ETF (Ondo Tokenized)",
+   "cap": 7069254,
+   "band": "5-50",
+   "jahr": 2026,
+   "categories": [
+    "real-world-assets-rwa"
+   ]
+  },
+  {
+   "symbol": "DOVU",
+   "name": "DOVU",
+   "cap": 7059303,
    "band": "5-50",
    "jahr": 2023,
    "categories": [
-    "decentralized-finance-defi"
+    "real-world-assets-rwa"
    ]
   },
   {
-   "symbol": "SN34",
-   "name": "BitMind",
-   "cap": 9916064,
+   "symbol": "SN66",
+   "name": "FakeNews",
+   "cap": 7057687,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
@@ -100,19 +232,9 @@
    ]
   },
   {
-   "symbol": "FAI",
-   "name": "Freysa AI",
-   "cap": 9914261,
-   "band": "5-50",
-   "jahr": 2026,
-   "categories": [
-    "artificial-intelligence"
-   ]
-  },
-  {
-   "symbol": "RSOXS",
-   "name": "Direxion Daily Semi Bear 3X ETF Tokenized Stock (Reality)",
-   "cap": 8242069,
+   "symbol": "IBITON",
+   "name": "iShares Bitcoin Trust (Ondo Tokenized)",
+   "cap": 6847793,
    "band": "5-50",
    "jahr": 2026,
    "categories": [
@@ -120,53 +242,11 @@
    ]
   },
   {
-   "symbol": "REI",
-   "name": "Rei",
-   "cap": 7831937,
-   "band": "5-50",
-   "jahr": 2026,
-   "categories": [
-    "artificial-intelligence"
-   ]
-  },
-  {
-   "symbol": "NETX",
-   "name": "NetX",
-   "cap": 7482627,
-   "band": "5-50",
-   "jahr": 2026,
-   "categories": [
-    "artificial-intelligence",
-    "payment-solutions",
-    "real-world-assets-rwa"
-   ]
-  },
-  {
-   "symbol": "LRC",
-   "name": "Loopring",
-   "cap": 7344065,
-   "band": "5-50",
-   "jahr": 2026,
-   "categories": [
-    "decentralized-finance-defi"
-   ]
-  },
-  {
-   "symbol": "AVGOX",
-   "name": "Broadcom xStock",
-   "cap": 6509234,
+   "symbol": "SN80",
+   "name": "OpenRoboto",
+   "cap": 5707158,
    "band": "5-50",
    "jahr": 2025,
-   "categories": [
-    "real-world-assets-rwa"
-   ]
-  },
-  {
-   "symbol": "COOKIE",
-   "name": "Cookie DAO",
-   "cap": 5045009,
-   "band": "5-50",
-   "jahr": 2026,
    "categories": [
     "artificial-intelligence"
    ]
@@ -174,168 +254,194 @@
  ],
  "raus": [
   {
-   "symbol": "BUSD0",
-   "name": "Bond USD0",
-   "cap": 469154094
+   "symbol": "RETH",
+   "name": "Rocket Pool ETH",
+   "cap": 492548572
   },
   {
-   "symbol": "KAU",
-   "name": "Kinesis Gold",
-   "cap": 319426314
+   "symbol": "BNSOL",
+   "name": "Binance Staked SOL",
+   "cap": 475194177
   },
   {
-   "symbol": "KAG",
-   "name": "Kinesis Silver",
-   "cap": 158304163
+   "symbol": "INJ",
+   "name": "Injective",
+   "cap": 471704999
   },
   {
-   "symbol": "SENA",
-   "name": "Ethena Staked ENA",
-   "cap": 102404980
+   "symbol": "CAKE",
+   "name": "PancakeSwap",
+   "cap": 468925111
   },
   {
-   "symbol": "PSOL",
-   "name": "Phantom Staked SOL",
-   "cap": 96306387
+   "symbol": "PSTUSDC",
+   "name": "PayFi Strategy Token USDC",
+   "cap": 431892301
   },
   {
-   "symbol": "IVVON",
-   "name": "iShares Core S&P 500 ETF (Ondo Tokenized ETF)",
-   "cap": 60886562
+   "symbol": "SAVAX",
+   "name": "BENQI Liquid Staked AVAX",
+   "cap": 134874381
   },
   {
-   "symbol": "SUSDX",
-   "name": "Staked Axis USD",
-   "cap": 35532882
+   "symbol": "BSOL",
+   "name": "BlazeStake Staked SOL",
+   "cap": 48379090
   },
   {
-   "symbol": "SFRXUSD",
-   "name": "Frax Staked frxUSD",
-   "cap": 29796687
+   "symbol": "PWT",
+   "name": "Permacast",
+   "cap": 24944426
   },
   {
-   "symbol": "SGOVON",
-   "name": "iShares 0-3 Month Treasury Bond ETF (Ondo Tokenized ETF)",
-   "cap": 24841951
+   "symbol": "INTCX",
+   "name": "Intel xStock",
+   "cap": 24777499
   },
   {
-   "symbol": "SNDKX",
-   "name": "Sandisk Corporation xStock",
-   "cap": 22973829
+   "symbol": "VVS",
+   "name": "VVS Finance",
+   "cap": 23906756
   },
   {
-   "symbol": "ABT",
-   "name": "Arcblock",
-   "cap": 17618645
+   "symbol": "SCRVUSD",
+   "name": "Savings crvUSD",
+   "cap": 17246050
   },
   {
-   "symbol": "BDCA",
-   "name": "BitDCA",
-   "cap": 16146034
+   "symbol": "TORN",
+   "name": "Tornado Cash",
+   "cap": 16360276
   },
   {
-   "symbol": "SN68",
-   "name": "NOVA",
-   "cap": 12304447
+   "symbol": "AGGON",
+   "name": "iShares Core US Aggregate Bond ETF (Ondo Tokenized ETF)",
+   "cap": 14329736
   },
   {
-   "symbol": "SKHYX",
-   "name": "SK Hynix xStock",
-   "cap": 9816961
+   "symbol": "SN34",
+   "name": "BitMind",
+   "cap": 9916064
   },
   {
-   "symbol": "SN5",
-   "name": "OpenKaito",
-   "cap": 9227265
+   "symbol": "ZENT",
+   "name": "Zentry",
+   "cap": 8237024
   },
   {
-   "symbol": "APR",
-   "name": "Capricorn",
-   "cap": 7837657
+   "symbol": "PARTI",
+   "name": "Particle Network",
+   "cap": 7504972
   },
   {
-   "symbol": "SN48",
-   "name": "Quantum Compute",
-   "cap": 7511810
+   "symbol": "NETX",
+   "name": "NetX",
+   "cap": 7482627
   },
   {
-   "symbol": "LAYER",
-   "name": "Solayer",
-   "cap": 7312338
+   "symbol": "PAXGY",
+   "name": "PAXGy",
+   "cap": 7411317
   },
   {
-   "symbol": "AAPLB",
-   "name": "Apple (bStocks Tokenized Stock)",
-   "cap": 7298055
+   "symbol": "LRC",
+   "name": "Loopring",
+   "cap": 7344065
   },
   {
-   "symbol": "RSOXL",
-   "name": "Direxion Daily Semi Bull 3X ETF Tokenized Stock (Reality)",
-   "cap": 7237279
+   "symbol": "AVGOX",
+   "name": "Broadcom xStock",
+   "cap": 6509234
   },
   {
-   "symbol": "EBTC",
-   "name": "Ether.fi Staked BTC",
-   "cap": 6355120
-  },
-  {
-   "symbol": "MSTR",
-   "name": "Strategy Inc. • Robinhood Token",
-   "cap": 6332768
+   "symbol": "RSPY",
+   "name": "SPDR S&P 500 ETF Trust Tokenized Stock (Reality)",
+   "cap": 6343509
   }
  ],
  "cap": [
   {
-   "symbol": "LISTA",
-   "von": 36506201,
-   "nach": 50984242,
-   "pct": 39.7
+   "symbol": "MMT",
+   "von": 28533007,
+   "nach": 38196730,
+   "pct": 33.9
   },
   {
-   "symbol": "BLESS",
-   "von": 13858253,
-   "nach": 18027555,
-   "pct": 30.1
+   "symbol": "SN53",
+   "von": 23555370,
+   "nach": 29727669,
+   "pct": 26.2
+  },
+  {
+   "symbol": "RSOXS",
+   "von": 8242069,
+   "nach": 23545917,
+   "pct": 185.7
+  },
+  {
+   "symbol": "IQ",
+   "von": 14772999,
+   "nach": 18932102,
+   "pct": 28.2
+  },
+  {
+   "symbol": "ANTS",
+   "von": 10875196,
+   "nach": 14436180,
+   "pct": 32.7
+  },
+  {
+   "symbol": "SN114",
+   "von": 5869922,
+   "nach": 7362270,
+   "pct": 25.4
+  },
+  {
+   "symbol": "SN41",
+   "von": 5237867,
+   "nach": 6709012,
+   "pct": 28.1
+  },
+  {
+   "symbol": "OVR",
+   "von": 7025637,
+   "nach": 5262951,
+   "pct": -25.1
   }
  ],
  "band": [
   {
-   "symbol": "KITE",
-   "von": "50-150",
-   "nach": "150-500"
-  },
-  {
-   "symbol": "NVDAX",
-   "von": "50-150",
-   "nach": "150-500"
-  },
-  {
    "symbol": "PENDLE",
+   "von": "50-150",
+   "nach": "150-500"
+  },
+  {
+   "symbol": "CAP",
    "von": "150-500",
    "nach": "50-150"
   },
   {
-   "symbol": "SPK",
-   "von": "5-50",
-   "nach": "50-150"
-  },
-  {
-   "symbol": "LISTA",
-   "von": "5-50",
-   "nach": "50-150"
-  },
-  {
-   "symbol": "COW",
+   "symbol": "SN4",
    "von": "5-50",
    "nach": "50-150"
   },
   {
    "symbol": "YFI",
-   "von": "50-150",
-   "nach": "5-50"
+   "von": "5-50",
+   "nach": "50-150"
+  },
+  {
+   "symbol": "XTEN",
+   "von": "5-50",
+   "nach": "50-150"
   },
   {
    "symbol": "MAG7.SSI",
+   "von": "5-50",
+   "nach": "50-150"
+  },
+  {
+   "symbol": "LISTA",
    "von": "50-150",
    "nach": "5-50"
   }
